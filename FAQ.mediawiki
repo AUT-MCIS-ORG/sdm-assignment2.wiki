@@ -24,9 +24,9 @@ In case we have any questions about usage of github repository, I would create a
 4, How do I create and name my branch?
    git clone git@github.com:AUT-MCIS-ORG/sdm-assignment2.git #if you haven't
    cd sdm-assignment2 #change directory into the source code
-   git checkout Alpha #if you are in team Alpha
-                Beta  #if Beta
-                Gamma #if Gamma
+   git checkout alpha #if you are in team Alpha, MUST in lower case
+                beta  #if Beta MUST in lower case
+                gamma #if Gamma MUST in lower case
    git checkout -b aa/<your preferred name without space> #for Alpha team
                    bb/<preferred name>                    #for Beta
                    gg/<preferred name>                    #for Gamma 
