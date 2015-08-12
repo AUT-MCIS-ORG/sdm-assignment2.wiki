@@ -1,4 +1,3 @@
-# Welcome to the sdm-assignment2 wiki!
 In case we have any questions about usage of github repository, I would create a FAQ wiki for the general questions. Anyone may post a question here, and answer or add comments on any question. Let's happy-code. 
 
 1. What do I need to start working on this project? 
