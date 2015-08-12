@@ -20,5 +20,14 @@ In case we have any questions about usage of github repository, I would create a
    All your work will be pulled by each scrum master to each team's main branch. 
 
 4, How do I create and name my branch?
-   
+   git clone git@github.com:AUT-MCIS-ORG/sdm-assignment2.git #if you haven't
+   cd sdm-assignment2 #change directory into the source code
+   git checkout Alpha #if you are in team Alpha
+                Beta  #if Beta
+                Gamma #if Gamma
+   git checkout -b aa/<your preferred name without space> #for Alpha team
+                   bb/<preferred name>                    #for Beta
+                   gg/<preferred name>                    #for Gamma 
+                   aa/maochuan                            #for example, I am from Alpha team
+   git push --set-upstream origin aa/<your name>          #to push your branch to upstream so that others can see your work
           
