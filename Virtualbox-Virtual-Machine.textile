@@ -1,0 +1,2 @@
+As Jim requested, everyone has one virtual machine image installed on our personal laptop. 
+One problem we normally find is: <b>How to access internet from inside the virtual machine?</b>
