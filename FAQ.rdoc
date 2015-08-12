@@ -1,6 +1,7 @@
 In case we have any questions about usage of github repository, I would create a FAQ wiki for the general questions. Anyone may post a question here, and answer or add comments on any question. Let's happy-code. 
 
 1. What do I need to start working on this project?
+
    A Linux/MacOSX operating system or a Linux virtual machine;
    A RVM installed(optinal)
    A ruby 2.2.0 installed, and rails 4.2.x installed locally;
@@ -10,6 +11,7 @@ In case we have any questions about usage of github repository, I would create a
    A heroku account and a heroku application, and a heroku PostgreSQL database
 
 2. How do I clone this repository to my local machine?
+
    CMD: "git clone git@github.com:AUT-MCIS-ORG/sdm-assignment2.git" or
    CMD: "git clone https://github.com/AUT-MCIS-ORG/sdm-assignment2.git"
 
