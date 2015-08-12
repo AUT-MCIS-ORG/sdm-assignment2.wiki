@@ -30,5 +30,6 @@ In case we have any questions about usage of github repository, I would create a
    git checkout -b aa/<your preferred name without space> #for Alpha team
                    bb/<preferred name>                    #for Beta
                    gg/<preferred name>                    #for Gamma 
-                   aa/maochuan                            #for example, I am from Alpha team
-   git push --set-upstream origin aa/<your name>          #to push your branch to upstream so that others can see your work
+                   aa/maochuan         #for example, I am from Alpha team
+   git push --set-upstream origin aa/<your name>          
+         #to push your branch to upstream so that others can see your work
