@@ -1,3 +1,8 @@
 As Jim requested, everyone has one virtual machine image installed on our personal laptop. 
-<b>How to access internet from inside the virtual machine?</b>
-This could be easily implemented by 'adding a new virtual network card to the virtual machine with type Host-only".
+1, How to access internet from inside the virtual machine?
+   This could be easily implemented by 'adding a new virtual network card to the virtual machine with type Host-only". Virtualbox -> Preferences -> Network -> Host-only Networks -> Click + button
+
+!https://github.com/AUT-MCIS-ORG/public/blob/master/virtualbox.preferences.png!
+
+   Right click the virtual machine -> Settings -> Network -> Click Adapther2 or 3 or 4
+!https://github.com/AUT-MCIS-ORG/public/blob/master/machine.network.setting.png!
