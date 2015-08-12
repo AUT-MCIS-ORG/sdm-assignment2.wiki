@@ -32,4 +32,3 @@ In case we have any questions about usage of github repository, I would create a
                    gg/<preferred name>                    #for Gamma 
                    aa/maochuan                            #for example, I am from Alpha team
    git push --set-upstream origin aa/<your name>          #to push your branch to upstream so that others can see your work
-          
