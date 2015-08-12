@@ -9,14 +9,17 @@ In case we have any questions about usage of github repository, I would create a
    A git utility
    A github account ( you see this message, most likely you already have)
    A heroku account and a heroku application, and a heroku PostgreSQL database
+
 2. How do I clone this repository to my local machine? 
    CMD: "git clone git@github.com:AUT-MCIS-ORG/sdm-assignment2.git" or
    CMD: "git clone https://github.com/AUT-MCIS-ORG/sdm-assignment2.git"
+
 3, Which branch should I work on? 
    There are one main branch called "master", which should NEVER be submitted upon!!! 
    There are also 3 branches for each of our 3 teams, which should ONLY be managed by each team's scrum master.
    Every team member should only work on your own branch, which is forked from your team's main branch. 
    All your work will be pulled by each scrum master to each team's main branch. 
+
 4, How do I create and name my branch?
    
           
