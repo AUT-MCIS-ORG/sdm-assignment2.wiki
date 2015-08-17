@@ -7,7 +7,7 @@
 ![](https://github.com/AUT-MCIS-ORG/public/blob/master/heroku.manual.deploy.png)
 
 # Access your application for example:  <https://serler.herokuapp.com/> 
-You should replace <serler> with your own application's name. 
+You should replace %serler% with your own application's name. 
 If you can not open the link, maybe you need to set your application's DATABASE_URL variable to your heroku database. 
 + Find your current database URL like: 
 ![](https://github.com/AUT-MCIS-ORG/public/blob/master/heroku.show.database.png)
