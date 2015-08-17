@@ -15,4 +15,10 @@ A new paragraph
         return 0;
     }
 
+`
+myFunction(){
+    alert('hi there');
+}
+`
+
 *italics line*  **strong line**
