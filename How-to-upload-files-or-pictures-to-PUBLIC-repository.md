@@ -9,7 +9,7 @@
 8. DONE
 
 # Problems you may encounter
-1. Your local repository's branch is behind github remote branch. So when you commit using **git push**, it will stop you
+1. Your local repository's branch is behind github remote branch. So when you commit using **git push**, it will stop you  
      **SOLUTION** 
          1.1.1. to run command **git pull** to synchronise local repo with remote repo, and then try **git push**
          1.1.2. or Ping Mao Chuan Li
