@@ -10,12 +10,12 @@
 
 # Problems you may encounter
 * Your local repository's branch is behind github remote branch. So when you commit using **git push**, it will stop you like
-`
+    `
 ZhangtekiMacBook-Air:public maochuanli$ git push 
 To git@github.com:AUT-MCIS-ORG/public.git
  ! [rejected]        master -> master (fetch first)
 error: failed to push some refs to 'git@github.com:AUT-MCIS-ORG/public.git'
-` 
+    ` 
      * **SOLUTION** to run command **git pull** to synchronise local repo with remote repo, and then try **git push**, or Ping Mao Chuan Li
 
 1. ddd
