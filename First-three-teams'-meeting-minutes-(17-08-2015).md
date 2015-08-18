@@ -1,4 +1,5 @@
 # First three teams' meeting minutes (17/08/2015) 
+***
 
 **Address**: ICT center
 **Participant**: Sneha Bhoopalan M, clyde D'souza, Chen Xiaoyu, Li Maochuan, He shuang, Jennifer Yang, Ye Zhou, Yao Jiayang, Udie-caoudhalf, Dccpike.
