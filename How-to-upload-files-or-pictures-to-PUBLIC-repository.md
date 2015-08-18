@@ -15,7 +15,7 @@
     
      * **SOLUTION** to run command **git pull** to synchronise local repo with remote repo, and then try **git push**, or Ping Mao Chuan Li
 
-    ZhangtekiMacBook-Air:public maochuanli$ git push 
-    To git@github.com:AUT-MCIS-ORG/public.git
-     ! [rejected]        master -> master (fetch first)
-    error: failed to push some refs to 'git@github.com:AUT-MCIS-ORG/public.git'
+     ZhangtekiMacBook-Air:public maochuanli$ git push 
+     To git@github.com:AUT-MCIS-ORG/public.git
+      ! [rejected]        master -> master (fetch first)
+     error: failed to push some refs to 'git@github.com:AUT-MCIS-ORG/public.git'
