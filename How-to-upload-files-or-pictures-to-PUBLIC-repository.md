@@ -9,7 +9,6 @@
 8. DONE
 
 # Problems you may encounter
-* Your local repository's branch is behind github remote branch. So when you commit using **git push**, it will stop you like
 
     To git@github.com:AUT-MCIS-ORG/public.git
      ! [rejected]        master -> master (fetch first)
@@ -19,7 +18,6 @@
     hint: to the same ref. You may want to first integrate the remote changes
     hint: (e.g., 'git pull ...') before pushing again.
     hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-  
-    * **SOLUTION** to run command **git pull** to synchronise local repo with remote repo, and then try **git push**, or Ping Mao Chuan Li
 
-
+* Your local repository's branch is behind github remote branch. So when you commit using **git push**, it will stop you like above
+   * **SOLUTION** to run command **git pull** to synchronise local repo with remote repo, and then try **git push**, or Ping Mao Chuan Li
