@@ -9,7 +9,7 @@
 8. DONE
 
 # Problems you may encounter
-* Your local repository's branch is behind github remote branch. So when you commit using **git push**, it will stop you like
+* Your local repository's branch is behind github remote branch. So when you commit using **git push**, it will stop you like  
     `
     ZhangtekiMacBook-Air:public maochuanli$ git push 
     To git@github.com:AUT-MCIS-ORG/public.git
