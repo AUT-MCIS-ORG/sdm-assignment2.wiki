@@ -7,3 +7,9 @@
 6. Commit these changes to your local git repo with command: **git commit -m "Mao Chuan Li added a few pictures for blar blar"**
 7. Upload your changes to github server with command: **git push**
 8. DONE
+
+# Problems you may encounter
+1. Your local repository's branch is behind github remote branch. So when you commit using **git push**, it will stop you
+1.1 **SOLUTION** 
+1.1.1 to run command **git pull** to synchronise local repo with remote repo, and then try **git push**
+1.1.1 or Ping Mao Chuan Li
