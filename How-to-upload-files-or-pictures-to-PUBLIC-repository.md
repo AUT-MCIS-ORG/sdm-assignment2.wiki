@@ -10,7 +10,7 @@
 
 # Problems you may encounter
 1. Your local repository's branch is behind github remote branch. So when you commit using **git push**, it will stop you  
-     **SOLUTION** 
+     **SOLUTION**  
           + to run command **git pull** to synchronise local repo with remote repo, and then try **git push**
           + or Ping Mao Chuan Li
 
