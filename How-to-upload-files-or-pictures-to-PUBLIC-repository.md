@@ -1,4 +1,4 @@
-Here are the steps:
+# Here are the steps:
 1. Open your terminal on your mac or linux, 
 2. Change your directory if you like with command "cd ~" 
 3. Run command: **git clone https://github.com/AUT-MCIS-ORG/public**
