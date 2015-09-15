@@ -12,7 +12,7 @@
 # 2015.09.16
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
+*Mao* |finished the authentication functionality for serler |will create the rest service today for Zhe | None
 *Eric*| | | 
 *Eva* | | | 
 *Jiayang*| | | 
