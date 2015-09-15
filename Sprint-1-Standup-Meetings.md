@@ -13,7 +13,7 @@
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
 *Mao* |finished the authentication functionality for serler |will create the rest service today for Zhe | None
-*Eric*| | | 
+*Eric*|draft database diagram to mao and get feedback from him |today I will modify it | None 
 *Eva* | | | 
 *Jiayang*| | | 
 *Allen*| | | 
