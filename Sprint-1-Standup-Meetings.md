@@ -17,7 +17,7 @@
 *Eva* |None |will create 2 cucumber test cases for authentication | None 
 *Jiayang*| | | 
 *Allen*| | | 
-*Jeffery*| | | 
+*Jeffery*|RSpec Study |will continue study | None 
 
 # 2015.09.17
   | What You Did | What You Will Do | Any Blocker
