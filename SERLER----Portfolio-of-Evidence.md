@@ -1,6 +1,22 @@
 # Welcome to the SDM SERLER Project - Alpha Team's Wiki
 In this page, we listed all relevant materials generated in the process of development of SERLER application
 
+# Current Sprint Burndown Chart
+https://docs.google.com/spreadsheets/d/1Svn_vg_LsR_JiSNcve9GZPzmbfnVvi0wCQ7MP78zzBM/edit#gid=0
+
+# Product and Sprint Backlog Management in Trello
+https://trello.com/b/us2lSCeq/sdm-project-team-alpha
+
+# The github repository link
+https://github.com/AUT-MCIS-ORG/sdm-assignment2
+
+# The Travis CI server
+https://travis-ci.org/
+
+# The SERLER application deployed in Heroku cloud
+https://serler.herokuapp.com
+
+
 # Sprint 1
 ## Week1
 Meeting  | Datetime | Materials | Comments
