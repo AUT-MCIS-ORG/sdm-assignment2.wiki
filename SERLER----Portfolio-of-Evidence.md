@@ -1,4 +1,4 @@
-# Welcome to the SDM Serler Project - Alpha Team's Wiki
+# Welcome to the SDM SERLER Project - Alpha Team's Wiki
 In this page, we listed all relevant materials generated in the process of development of SERLER application
 
 # Sprint 1
