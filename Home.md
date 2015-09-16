@@ -24,7 +24,7 @@ https://serler.herokuapp.com
 ## Week1
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
-*Sprint Planning Meeting* | 2015.09.14 | ?| hosted on 7th floor in WT building after SDM class 
+*Sprint Planning Meeting + Poker Sizing* | 2015.09.14 | ?| hosted on 7th floor in WT building after SDM class 
 *Daily Standup Meetings*| daily | https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/Sprint-1-Standup-Meetings | daily meeting in the morning on Facebook Messenger
 *Sprint Pair Program* | ?| ?| ? 
 *Mockup Pages* |2015.08.15 | https://github.com/AUT-MCIS-ORG/public/blob/master/Alpha%20Assets/serler.search.mockup-v1.pdf | first version, need updates with more features requested by PO
