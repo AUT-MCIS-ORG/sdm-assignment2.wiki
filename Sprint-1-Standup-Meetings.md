@@ -15,8 +15,8 @@
 *Mao* |finished the authentication functionality for serler |will create the rest service today for Zhe | None
 *Eric*|draft database diagram to mao and get feedback from him |today I will modify it | None 
 *Eva* |None |will create 2 cucumber test cases for authentication | None 
-*Jiayang*| | | 
-*Allen*| | | 
+*Jiayang*| None | None | None 
+*Allen*| None| None | None
 *Jeffery*|RSpec Study |will continue study | None 
 
 # 2015.09.17
