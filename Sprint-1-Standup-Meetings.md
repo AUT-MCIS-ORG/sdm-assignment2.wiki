@@ -22,7 +22,7 @@
 # 2015.09.17
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
+*Mao* |created a few wiki pages to organize evidences |will create the SearchFields Model and the REST service | None 
 *Eric*| | | 
 *Eva* | | | 
 *Jiayang*| | | 
