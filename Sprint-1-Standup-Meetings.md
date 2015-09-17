@@ -24,10 +24,10 @@
 --- | --- | --- |---
 *Mao* |created a few wiki pages to organize evidences |will create the SearchFields Model and the REST service | None 
 *Eric*| | | 
-*Eva* | | | 
+*Eva* |none |will upload the planning video file to github/google drive (400mb) | None 
 *Jiayang*| | | 
 *Allen*| | | 
-*Jeffery*| | | 
+*Jeffery*| prepared test for AI class | continue study RSpec | None 
 
 # 2015.09.18
   | What You Did | What You Will Do | Any Blocker
