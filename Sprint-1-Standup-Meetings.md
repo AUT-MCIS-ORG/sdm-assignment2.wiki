@@ -23,7 +23,7 @@
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
 *Mao* |created a few wiki pages to organize evidences |will create the SearchFields Model and the REST service | None 
-*Eric*| | | 
+*Eric*| had a discussion with Mao about web page design/development process |Today I will do a graphic design of the logo and page to demo the final style of the site | None 
 *Eva* |none |will upload the planning video file to github/google drive (400mb) | None 
 *Jiayang*| | | 
 *Allen*| | | 
