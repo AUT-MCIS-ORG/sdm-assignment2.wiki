@@ -32,9 +32,9 @@
 # 2015.09.18
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
+*Mao* |Yesterday I created a rest service for listing all the search conditions. Wang zhe can try consume it with ajax code |Today I will migrate the default test framework from test:unit to rspec in our project | none
+*Eric*|yesterday, the graphics design process is slowe than I expected |hopefully I can finish it today | None
+*Eva* |yesterday, I explored to create multiple cucumber scenario with different steps, means I learn the further information of cucumber | continue creating scenarios | None 
 *Jiayang*| | | 
 *Allen*| | | 
 *Jeffery*| | | 
