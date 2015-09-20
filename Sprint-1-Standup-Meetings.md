@@ -42,7 +42,7 @@
 # 2015.09.21
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
+*Mao* | enabled the cucumber and rspec test framework in our rails project| I will review the project status and reply back to Paul for what commitment we will deliver | Progress is not good as expected.  
 *Eric*| | | 
 *Eva* | | | 
 *Jiayang*| | | 
