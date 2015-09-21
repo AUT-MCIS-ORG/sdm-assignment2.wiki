@@ -37,17 +37,17 @@
 *Eva* |yesterday, I explored to create multiple cucumber scenario with different steps, means I learn the further information of cucumber | continue creating scenarios | None 
 *Jiayang*| | | 
 *Allen*| | | 
-*Jeffery*| | | 
+*Jeffery*| | |  
 
 # 2015.09.21
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
 *Mao* | enabled the cucumber and rspec test framework in our rails project| I will review the project status and reply back to Paul for what commitment we will deliver | Progress is not good as expected.  
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
+*Eric*| Finished several pages|I will finish most of the html | None
+*Eva* |Tried multiple scenarios | I will work out Login page scenario| Put the scripts in Ruby/Rails 
+*Jiayang*|Finished all the user story | I will create new diagrams | None
 *Allen*| Solve Ajax and JQuery technical issue.| I will solve new front-end technical issues | I can't go though all the queries. I spent a lot of time on setting JVM env.  
-*Jeffery*| | | 
+*Jeffery*| learnt to set up the RSpec env | I will write one RSpec case | None 
 
 # 2015.09.22
   | What You Did | What You Will Do | Any Blocker
