@@ -46,7 +46,7 @@
 *Eric*| | | 
 *Eva* | | | 
 *Jiayang*| | | 
-*Allen*| | | 
+*Allen*| Solve Ajax and JQuery technical issue.| I will solve new front-end technical issues | I can't go though all the queries. I spent a lot of time on setting JVM env.  
 *Jeffery*| | | 
 
 # 2015.09.22
