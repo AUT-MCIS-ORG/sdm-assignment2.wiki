@@ -66,7 +66,7 @@
 *Eric*|Yesterday, I finished the research results page  |today I will modify the color as required | No other issue
 *Eva* |I have finished setting headless testing  |I will try to run them on server | none
 *Jiayang*| Yesterday I haven't done much|But today Im gonna collect stand up meeting records and do a few modification on project mock up | None
-*Allen*| | | 
+*Allen*|Yesterday I finished task of front-end development |Today, I'm going to study list tools based on jquery | No issues so far
 *Jeffery*| | | 
 
 # 2015.09.24
