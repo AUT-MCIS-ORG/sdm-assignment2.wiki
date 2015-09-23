@@ -52,20 +52,20 @@
 # 2015.09.22
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
+*Mao* |yesterday I started to list all system links, and the related controllers and actions for SERLER  |I am continuing to do that, and creating the dummy web pages | we are behind schedule, we need be hurry to prepare Thursday review
+*Eric*|I finished the html of login and welcome page  |today I will do the search results page |No Issues
+*Eva* | I have finished four cucumber scenario yesterday  | I will try to setting headless testing today | I don't know whether I can finish the headless testing and whether I can make the testing run on the server
+*Jiayang*|Yesterday I had a look of our project mock up with Mao to identify some changes |Today I gonna update the standup meeting | None 
+*Allen*|Yesterday I addressed technical issues about send Ajax request based on jquery and list json data by jquery |Today, I plan to do the test integrate into the rest service, and to address the potential issues.  |My issues: I need HTML search pages. 
 *Jeffery*| | | 
 
 # 2015.09.23
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
+*Mao* |Yesterday I created all the dummy web pages and url links for the search module, and also I merged the beautiful HTML codes from Xiao yu to our project. Then I deployed it to serler.herokuapp.com |Today, I am pair programming with Zhe to develop the search home page to prepare the demo to Jim tomorrow afternoon | None
+*Eric*|Yesterday, I finished the research results page  |today I will modify the color as required | No other issue
+*Eva* |I have finished setting headless testing  |I will try to run them on server | none
+*Jiayang*| Yesterday I haven't done much|But today Im gonna collect stand up meeting records and do a few modification on project mock up | None
 *Allen*| | | 
 *Jeffery*| | | 
 
