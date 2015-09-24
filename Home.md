@@ -26,7 +26,7 @@ Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
 *Sprint Planning Meeting + Planning Poker Sizing* | 2015.09.14 | https://drive.google.com/folderview?id=0BzeiIEOTpU2DTEhjSkNRNVFmZ3M&usp=sharing | hosted on 7th floor in WT building after SDM class 
 *Daily Standup Meetings*| daily | https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/Sprint-1-Standup-Meetings | daily meeting in the morning on Facebook Messenger
-*Sprint Pair Program* | ?| ?| ? 
+*Sprint Pair Programming* | 2015.09.23| https://github.com/AUT-MCIS-ORG/public/tree/master/Pair-Programm-09-23| at Mao's home 
 *Mockup Pages* |2015.08.15 | https://github.com/AUT-MCIS-ORG/public/blob/master/Alpha%20Assets/serler.search.mockup-v1.pdf | first version, need updates with more features requested by PO
 ## Week2 
 Meeting  | Datetime | Materials | Comments
