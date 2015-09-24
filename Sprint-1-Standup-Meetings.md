@@ -42,7 +42,7 @@
 # 2015.09.21
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-Video | https://drive.google.com/drive/folders/0B3QW0658qRY-Z3Jscm1TZnhjYVE | Venue: 7th floor in WT building |
+Video | Time: 12:30pm after class  | Venue: 7th floor in WT building | https://drive.google.com/drive/folders/0B3QW0658qRY-Z3Jscm1TZnhjYVE
 *Mao* | enabled the cucumber and rspec test framework in our rails project| I will review the project status and reply back to Paul for what commitment we will deliver | Progress is not good as expected.  
 *Eric*| Finished several pages|I will finish most of the html | None
 *Eva* |Tried multiple scenarios | I will work out Login page scenario| Put the scripts in Ruby/Rails 
