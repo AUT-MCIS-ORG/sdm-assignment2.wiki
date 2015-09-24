@@ -1,7 +1,7 @@
-### JS code standard in Serler
+# JS code standard in Serler
 
-## Author: Zhe Wang
-## Date: 10, Sep (continuous update)
+### Author: Zhe Wang
+### Date: 10, Sep (continuous update)
 
 * JavaScript Files
 
