@@ -73,19 +73,19 @@ Video | Time: 12:30pm after class  | Venue: 7th floor in WT building | https://d
 # 2015.09.24
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
+*Mao* |  I paired programming with Zhe yesterday to set up the development env for Zhe, and watched him programming the front end search web page.|Today, I am updating the search result web page with the css styles  from xiaoyu. Later this afternoon, review with Jim/PO | No issue if we don't have issue with Jim this afternoon
 *Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
-*Jeffery*| | | 
+*Eva* | yesterday, I worked on some other things, so no effort spent on SDM|Today, I will attend review meeting | No issues
+*Jiayang*| Yesterday, I updated wiki pages with everyone's standup meeting status|Today I will work on updating mock up  | Issues with mock up import from Mao's version
+*Allen*| Yesterday, I finish the task of sprint 1 in the front-end part. And conducted pair programming with MaoChuang.|Today, I'm going to write JS code standard, and some public resource for the team. In addition, study the list tools based on jquery.| No issues
+*Jeffery*|Development environment has been set up |Still learning ruby and rspec. | No issues
 
 # 2015.09.25
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
+*Mao* |Yesterday, none just had a review meeting |today had the retrospective meeting | No issue
 *Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
-*Jeffery*| | | 
+*Eva* |Yesterday, I created a cucumber scenario for search |Today, I attend retrospective meeting and I will continue to write cucumber scenario | No issue
+*Jiayang*|Yesterday, I modified our project mockup and upload it to wiki as version2.0|Today I'm going to do a few more changes for our mockup due to updated requirements and create a facebook group page |No issues
+*Allen*|Yesterday, I learned and studied the list tools based on jquery |Today, I'll try to implement Product owner's requirements on review meeting | No issues so far
+*Jeffery*|Learning Ruby and Rspec |Try to implement testing on our project later on | No issues
