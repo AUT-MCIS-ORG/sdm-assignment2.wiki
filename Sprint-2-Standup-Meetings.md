@@ -1,51 +1,51 @@
 # 2015.09.28
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
-*Jeffery*| | | 
+*Mao* |Last friday, we hosted the retrospective meeting, and came up with a team contract agreed by everyone. |Today, we will start the sprint2, so will have the planning meeting. |No Issues
+*Eric*| Last Friday, I change the colour of the application to green and push it to Github, | Today, I will update the Database Diagram.| No issues
+*Eva* | I did nothing yesterday | I will attend scrum plan meeting today|No issues
+*Jiayang*|Yesterday, I have updated project mockup into version 3 and uploaded on wiki.  No issues. | today, I am gonna have scrum meeting and learn something about Rspec.| No issues.
+*Allen*|Yesterday, I studied techniques about how to address requirements of PO.  | Today, I attend scrum plan meeting about sprint2 and continue to study relative techniques.| No issues
+*Jeffery*| I was studying Rspec on weekends.|I will implement tests on the tasks for sprint 2 recently. | No issues
 
 # 2015.09.29
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
-*Jeffery*| | | 
+*Mao* |Yesterday I created team contract, team structure, sprint goal and done criteria in trello board, sent a mail to PO to inform him our dev plan for sprint2 |oday, i will discuss mockup design with Jiayang Yao | No issue
+*Eric*| Yesterday, I'v attended the sprint planning meeting for sprint 2. |Today, I will fix some css error and write the search conditions. | I have an issue with the logo.
+*Eva* | I have attended scrum plan meeting yesterday.|I will create two new cucumber scenario and put them on github. | No issues
+*Jiayang*| Yesterday, I've attended the scrum meeting for sprint 2.|oday, I am gonna keep update the mockup as scrum master requested. | Issues with understanding of requirements for mockup.
+*Allen*| Yesterday, I studied jQuery techniques and related techniques for list tool, and attended the sprint planning meeting for sprint 2. | oday, I will do some improvements from PO's requirements|  No issues so far.
+*Jeffery*|Yesterday, scrum team members and I had sprint planning meeting together. | Today I will implement Rspec teating on our project| No issue
 
 # 2015.09.30
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
-*Jeffery*| | | 
+*Mao* |Yesterday discussed mockup design with Jiayang Yao, also received feedback from Paul, |today i will discuss with u all to see how to meet Paul's new requirements, | No issue
+*Eric*| Yesterday, I fixed the css bugs| oday, I will modify the login buttons so that they are more obvious to users.| No issues
+*Eva* |Yesterday, I have finished two cucumber scenario | Today, I will executing all the existing scenarios and upload the passed scenario to Github| None 
+*Jiayang*|Yesterday, I met up with Mao and updated the mockup to version 4 | today I am gonna focus on my other assignments| No issues
+*Allen*| Yesterday, I fixed the search condition pages according to PO's demand.| Today, I'll keep studying list tools and try to code new requirements| No issues
+*Jeffery*||| 
 
 # 2015.10.01
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
-*Jeffery*| | | 
+*Mao* | None|None but on other projects | No issue
+*Eric*| Yesterday, I modified the location of the "sign out" button and fixed some css bug.| Today, No plan| No other issues
+*Eva* | Yesterday, I have write steps for three cucumber scenario on search function| Today, I will work on other papers| I still have no time to set the message template in Github, so I used the old format yesterday when I push my script to github.
+*Jiayang*|Yesterday, I've update mockup to Version 5, |today Im gonna mainly focus on my other assignments. | No issues
+*Allen*|Yesterday, I coded the sprint2 features. |Today, I will keep studying related techniques and coding for new features | No issue
+*Jeffery*| Yesterday, I built up a new dev environment| Today, I will implement Rspec on our project.| 
 
 # 2015.10.02
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
+*Mao* | I did nothing for SDM yesterday| I did nothing for SDM yesterday| None
+*Eric*| Yesterday, I wrote the search conditions,| today, I will beautify the search page| No issues
+*Eva* | I worked on other papers yesterday.| Today, I will work on other papers| No issues
+*Jiayang*|Yesterday, I worked on other assignment. |oday I'm gonna continue to work on my other papers | No issues.
+*Allen*| Yesterday, I coded user story No 1.|Today, I'll address the technical difficulty of no 1 | No issues
 *Jeffery*| | | 
 =================================
 # 2015.10.05
