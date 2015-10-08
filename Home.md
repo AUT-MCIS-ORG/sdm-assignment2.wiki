@@ -13,6 +13,9 @@ https://github.com/AUT-MCIS-ORG/sdm-assignment2
 # The defects managed in github.com
 https://github.com/AUT-MCIS-ORG/sdm-assignment2/issues
 
+# The Coding Standard
+https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/JS-code-standard-in-Serler
+
 # The Travis CI server
 https://travis-ci.org/
 
