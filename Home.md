@@ -26,7 +26,7 @@ Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
 *Sprint Planning Meeting + Planning Poker Sizing* | 2015.09.14 | https://drive.google.com/folderview?id=0BzeiIEOTpU2DTEhjSkNRNVFmZ3M&usp=sharing | hosted on 7th floor in WT building after SDM class 
 *Daily Standup Meetings*| daily | https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/Sprint-1-Standup-Meetings | daily meeting in the morning on Facebook Messenger
-*Sprint Pair Programming* | 2015.09.23| at Mao's home, the pair programming is efficient, especially in communication. The development environment of Zhe's was setup quickly, which sped up the development progress greatly. But the coding of Javascript/jQuery was totally a maze to Mao, who doesn't know about Frontend program| https://github.com/AUT-MCIS-ORG/public/tree/master/Pair-Programm-09-23 
+*Sprint Pair Programming* | 2015.09.23| at Mao's home, the pair programming was efficient, especially in communication. The development environment of Zhe's was setup quickly, which helped speed up the development progress greatly. But the coding of Javascript/jQuery was totally a maze to Mao, who doesn't know about Frontend programming. Also to meet together, Zhe had to drive 30 minutes for this meeting. | https://github.com/AUT-MCIS-ORG/public/tree/master/Pair-Programm-09-23 
 *Mockup Pages* |2015.08.15 | https://github.com/AUT-MCIS-ORG/public/blob/master/Alpha%20Assets/serler.search.mockup-v1.pdf | first version, need updates with more features requested by PO
 ## Week2 
 Meeting  | Datetime | Materials | Comments
