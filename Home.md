@@ -24,6 +24,7 @@ https://serler.herokuapp.com
 
 
 # Sprint 1
+![](https://github.com/AUT-MCIS-ORG/public/blob/master/Burndown.Charts/sprint1.snapshot.JPG?raw=true)
 ## Week1
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
@@ -39,6 +40,7 @@ Meeting  | Datetime | Materials | Comments
 *Sprint Retrospective Meeting* |2015.09.25 |The reflection on the past 2 weeks are very helpful for team construction. We all talked about the problems happened and came up a team contract to further improve the development process. Everyone has agreed on them. |https://drive.google.com/drive/folders/0B3QW0658qRY-Y3FId2o2SGp3YW8 
 
 # Sprint 2
+![](https://github.com/AUT-MCIS-ORG/public/blob/master/Burndown.Charts/sprint2.snapshot.JPG?raw=true)
 ## Week1
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
