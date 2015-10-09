@@ -36,7 +36,7 @@ Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
 *Standup Meeting after class* | 2015.9.21 | this time we did NOT stand up, in reflection, this was a mistake, and it really exceeded 15 minutes, maybe it last more than 30 minutes |  https://drive.google.com/open?id=0B3QW0658qRY-OUtFS0lENzlhcms
 *Sprint Review Meeting* | 2015.09.24 | unfortunately we did not record this meeting, but the feedback from Jim is very helpful for us to improve our development process| reserved with PO and Jim on 2015.09.24 5:00pm
-*Sprint Retrospective Meeting* |2015.09.25 |https://drive.google.com/drive/folders/0B3QW0658qRY-Y3FId2o2SGp3YW8 | 
+*Sprint Retrospective Meeting* |2015.09.25 |The reflection on the past 2 weeks are very helpful for team construction. We all talked about the problems happened and came up a team contract to further improve the development process. Everyone has agreed on them. |https://drive.google.com/drive/folders/0B3QW0658qRY-Y3FId2o2SGp3YW8 
 
 # Sprint 2
 ## Week1
@@ -50,7 +50,14 @@ Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
 *Standup Meeting after class* | 2015.10.05 | this time we did STAND UP and answered the 3 questions | https://drive.google.com/open?id=0B3QW0658qRY-QUYyYkRvOGpQWmc
 *Sprint Review Meeting* | 2015.10.08 | Both Jim and Paul see satisfied with current development process and progress. A few suggestions from Paul are recorded, which will be addressed and replied to Paul by next Monday | ??
-*Sprint Retrospective Meeting* | 2015.10.08 after review meetinig | https://drive.google.com/drive/folders/0B3QW0658qRY-aG1LZXpiUThZMjQ | 
+*Sprint Retrospective Meeting* | 2015.10.08 after review meetinig |Good：
+Agile is implement better, for example, everyone involved better in this project and the communication among team members are better.
+Team contract helps team member commit to the team
+Bad: 
+Git is difficult to use
+Underestimate the difficulty and effort of the tasks , lead to low progress of the projects
+Evidence do not be organised properly
+More manual testing needed  | https://drive.google.com/drive/folders/0B3QW0658qRY-aG1LZXpiUThZMjQ
 *Sprint Pair Program* | 2015.10.08 | git usage is a barrier for all developers, who have no git usage experiences before. The pair programming is mainly to demonstrate how to collaborate using the git tool | ? 
 
 # Sprint 3
