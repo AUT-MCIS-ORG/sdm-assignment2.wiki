@@ -5,6 +5,8 @@
 ## Header 1.1
 ### Header 1.1.1
 
+[I'm an inline-style link](https://www.google.com)
+
 * List 1
 * List 2
 * List 3
