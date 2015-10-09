@@ -34,21 +34,24 @@ Meeting  | Datetime | Materials | Comments
 ## Week2 
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
-*Sprint Review Meeting* | 2015.09.24 | ?| reserved with PO and Jim on 2015.09.24 5:00pm
-*Sprint Retrospective Meeting* | | | 
+*Standup Meeting after class* | 2015.9.21 | this time we did NOT stand up, in reflection, this was a mistake, and it really exceeded 15 minutes, maybe it last more than 30 minutes |  https://drive.google.com/open?id=0B3QW0658qRY-OUtFS0lENzlhcms
+*Sprint Review Meeting* | 2015.09.24 | unfortunately we did not record this meeting, but the feedback from Jim is very helpful for us to improve our development process| reserved with PO and Jim on 2015.09.24 5:00pm
+*Sprint Retrospective Meeting* |2015.09.25 |https://drive.google.com/drive/folders/0B3QW0658qRY-Y3FId2o2SGp3YW8 | 
 
 # Sprint 2
 ## Week1
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
-*Sprint Planning Meeting* | 2015.09.28 | ?| hosted on 7th floor in WT building after SDM class 
+*Sprint Planning Meeting* | 2015.09.28 | https://drive.google.com/open?id=0B3QW0658qRY-bEpENDNxMVQxcDA| hosted on 7th floor in WT building after SDM class 
 *Daily Standup Meetings*| daily | https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/Sprint-2-Standup-Meetings | daily meeting in the morning on Facebook Messenger
-*Sprint Pair Program* | ?| ?| ? 
+
 ## Week2 
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
-*Sprint Review Meeting* | 2015.10.?? | ?| ??
-*Sprint Retrospective Meeting* | | | 
+*Standup Meeting after class* | 2015.10.05 | this time we did STAND UP and answered the 3 questions | https://drive.google.com/open?id=0B3QW0658qRY-QUYyYkRvOGpQWmc
+*Sprint Review Meeting* | 2015.10.08 | Both Jim and Paul see satisfied with current development process and progress. A few suggestions from Paul are recorded, which will be addressed and replied to Paul by next Monday | ??
+*Sprint Retrospective Meeting* | 2015.10.08 after review meetinig | https://drive.google.com/drive/folders/0B3QW0658qRY-aG1LZXpiUThZMjQ | 
+*Sprint Pair Program* | 2015.10.08 | git usage is a barrier for all developers, who have no git usage experiences before. The pair programming is mainly to demonstrate how to collaborate using the git tool | ? 
 
 # Sprint 3
 ## Week1
