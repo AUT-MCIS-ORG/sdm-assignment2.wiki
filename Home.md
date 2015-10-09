@@ -28,16 +28,16 @@ https://serler.herokuapp.com
 ## Week1
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
-*Sprint Planning Meeting + Planning Poker Sizing* | 2015.09.14 | https://drive.google.com/folderview?id=0BzeiIEOTpU2DTEhjSkNRNVFmZ3M&usp=sharing | hosted on 7th floor in WT building after SDM class 
-*Daily Standup Meetings*| daily | https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/Sprint-1-Standup-Meetings | daily meeting in the morning on Facebook Messenger
-*Sprint Pair Programming* | 2015.09.23| at Mao's home, the pair programming was efficient, especially in communication. The development environment of Zhe's was setup quickly, which helped speed up the development progress greatly. But the coding of Javascript/jQuery was totally a maze to Mao, who doesn't know about Frontend programming. Also to meet together, Zhe had to drive 30 minutes for this meeting. | https://github.com/AUT-MCIS-ORG/public/tree/master/Pair-Programm-09-23 
-*Mockup Pages* |2015.08.15 | https://github.com/AUT-MCIS-ORG/public/blob/master/Alpha%20Assets/serler.search.V4.pdf | first version, need updates with more features requested by PO
+*Sprint Planning Meeting + Planning Poker Sizing* | 2015.09.14 | [planning + poker game](https://drive.google.com/folderview?id=0BzeiIEOTpU2DTEhjSkNRNVFmZ3M&usp=sharing) | hosted on 7th floor in WT building after SDM class 
+*Daily Standup Meetings*| daily | [All sprint daily standup meetings](https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/Sprint-1-Standup-Meetings) | daily meeting in the morning on Facebook Messenger
+*Sprint Pair Programming* | 2015.09.23| [pictures ](https://github.com/AUT-MCIS-ORG/public/tree/master/Pair-Programm-09-23) | at Mao's home, the pair programming was efficient, especially in communication. The development environment of Zhe's was setup quickly, which helped speed up the development progress greatly. But the coding of Javascript/jQuery was totally a maze to Mao, who doesn't know about Frontend programming. Also to meet together, Zhe had to drive 30 minutes for this meeting. 
+*Mockup Pages* |2015.08.15 | [mockup v4](https://github.com/AUT-MCIS-ORG/public/blob/master/Alpha%20Assets/serler.search.V4.pdf) | first version, need updates with more features requested by PO
 ## Week2 
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
-*Standup Meeting after class* | 2015.9.21 | this time we did NOT stand up, in reflection, this was a mistake, and it really exceeded 15 minutes, maybe it last more than 30 minutes |  https://drive.google.com/open?id=0B3QW0658qRY-OUtFS0lENzlhcms
+*Standup Meeting after class* | 2015.9.21 | this time we did NOT stand up, in reflection, this was a mistake, and it really exceeded 15 minutes, maybe it last more than 30 minutes |  [monday standup face2face meeting](https://drive.google.com/open?id=0B3QW0658qRY-OUtFS0lENzlhcms)
 *Sprint Review Meeting* | 2015.09.24 | unfortunately we did not record this meeting, but the feedback from Jim is very helpful for us to improve our development process| reserved with PO and Jim on 2015.09.24 5:00pm
-*Sprint Retrospective Meeting* |2015.09.25 |The reflection on the past 2 weeks are very helpful for team construction. We all talked about the problems happened and came up a team contract to further improve the development process. Everyone has agreed on them. |https://drive.google.com/open?id=0B3QW0658qRY-S3UyNUVFU1Z4TkE 
+*Sprint Retrospective Meeting* |2015.09.25 |The reflection on the past 2 weeks are very helpful for team construction. We all talked about the problems happened and came up a team contract to further improve the development process. Everyone has agreed on them. | [retrospective of sprint 1](https://drive.google.com/open?id=0B3QW0658qRY-S3UyNUVFU1Z4TkE) 
 
 # Sprint 2
 ![](https://github.com/AUT-MCIS-ORG/public/blob/master/Burndown.Charts/sprint2.snapshot.JPG?raw=true)
