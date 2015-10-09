@@ -50,14 +50,7 @@ Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
 *Standup Meeting after class* | 2015.10.05 | this time we did STAND UP and answered the 3 questions | https://drive.google.com/open?id=0B3QW0658qRY-QUYyYkRvOGpQWmc
 *Sprint Review Meeting* | 2015.10.08 | Both Jim and Paul see satisfied with current development process and progress. A few suggestions from Paul are recorded, which will be addressed and replied to Paul by next Monday | ??
-*Sprint Retrospective Meeting* | 2015.10.08 after review meetinig |Good：
-Agile is implement better, for example, everyone involved better in this project and the communication among team members are better.
-Team contract helps team member commit to the team
-Bad: 
-Git is difficult to use
-Underestimate the difficulty and effort of the tasks , lead to low progress of the projects
-Evidence do not be organised properly
-More manual testing needed  | https://drive.google.com/drive/folders/0B3QW0658qRY-aG1LZXpiUThZMjQ
+*Sprint Retrospective Meeting* | 2015.10.08 after review meetinig |Good：Agile is implement better, for example, everyone involved better in this project and the communication among team members are better.Team contract helps team member commit to the team.  Bad: Git is difficult to use Underestimate the difficulty and effort of the tasks , lead to low progress of the projects Evidence do not be organised properly; More manual testing needed  | https://drive.google.com/drive/folders/0B3QW0658qRY-aG1LZXpiUThZMjQ
 *Sprint Pair Program* | 2015.10.08 | git usage is a barrier for all developers, who have no git usage experiences before. The pair programming is mainly to demonstrate how to collaborate using the git tool | ? 
 
 # Sprint 3
