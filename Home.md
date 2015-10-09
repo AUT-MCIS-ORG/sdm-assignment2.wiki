@@ -35,32 +35,32 @@ Meeting  | Datetime | Materials | Comments
 ## Week2 
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
-*Standup Meeting after class* | 2015.9.21 | this time we did NOT stand up, in reflection, this was a mistake, and it really exceeded 15 minutes, maybe it last more than 30 minutes |  [monday standup face2face meeting](https://drive.google.com/open?id=0B3QW0658qRY-OUtFS0lENzlhcms)
-*Sprint Review Meeting* | 2015.09.24 | unfortunately we did not record this meeting, but the feedback from Jim is very helpful for us to improve our development process| reserved with PO and Jim on 2015.09.24 5:00pm
-*Sprint Retrospective Meeting* |2015.09.25 |The reflection on the past 2 weeks are very helpful for team construction. We all talked about the problems happened and came up a team contract to further improve the development process. Everyone has agreed on them. | [retrospective of sprint 1](https://drive.google.com/open?id=0B3QW0658qRY-S3UyNUVFU1Z4TkE) 
+*Standup Meeting after class* | 2015.9.21 |  [monday standup face2face meeting](https://drive.google.com/open?id=0B3QW0658qRY-OUtFS0lENzlhcms)| this time we did NOT stand up, in reflection, this was a mistake, and it really exceeded 15 minutes, maybe it last more than 30 minutes 
+*Sprint Review Meeting* | 2015.09.24 | reserved with PO and Jim on 2015.09.24 5:00pm| unfortunately we did not record this meeting, but the feedback from Jim is very helpful for us to improve our development process
+*Sprint Retrospective Meeting* |2015.09.25 | [retrospective of sprint 1](https://drive.google.com/open?id=0B3QW0658qRY-S3UyNUVFU1Z4TkE) |The reflection on the past 2 weeks are very helpful for team construction. We all talked about the problems happened and came up a team contract to further improve the development process. Everyone has agreed on them. 
 
 # Sprint 2
 ![](https://github.com/AUT-MCIS-ORG/public/blob/master/Burndown.Charts/sprint2.snapshot.JPG?raw=true)
 ## Week1
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
-*Sprint Planning Meeting* | 2015.09.28 | https://drive.google.com/open?id=0B3QW0658qRY-bEpENDNxMVQxcDA| hosted on 7th floor in WT building after SDM class 
-*Daily Standup Meetings*| daily | https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/Sprint-2-Standup-Meetings | daily meeting in the morning on Facebook Messenger
+*Sprint Planning Meeting* | 2015.09.28 | [planning meeting](https://drive.google.com/open?id=0B3QW0658qRY-bEpENDNxMVQxcDA)| hosted on 7th floor in WT building after SDM class 
+*Daily Standup Meetings*| daily | [sprint 2 all daily standup meetings](https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/Sprint-2-Standup-Meetings) | daily meeting in the morning on Facebook Messenger
 
 ## Week2 
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
-*Standup Meeting after class* | 2015.10.05 | this time we did STAND UP and answered the 3 questions | https://drive.google.com/open?id=0B3QW0658qRY-QUYyYkRvOGpQWmc
-*Sprint Review Meeting* | 2015.10.08 | Both Jim and Paul see satisfied with current development process and progress. A few suggestions from Paul are recorded, which will be addressed and replied to Paul by next Monday | https://drive.google.com/folderview?id=0BzeiIEOTpU2DZTNKTnB6SmFFODg&usp=drive_web
-*Sprint Retrospective Meeting* | 2015.10.08 after review meetinig |Good：Agile is implement better, for example, everyone involved better in this project and the communication among team members are better.Team contract helps team member commit to the team.  Bad: Git is difficult to use Underestimate the difficulty and effort of the tasks , lead to low progress of the projects Evidence do not be organised properly; More manual testing needed  | https://drive.google.com/folderview?id=0B3QW0658qRY-aG1LZXpiUThZMjQ&usp=sharing
-*Sprint Pair Program* | 2015.10.08 | git usage is a barrier for all developers, who have no git usage experiences before. The pair programming is mainly to demonstrate how to collaborate using the git tool, and discuss how to beautify the web pages. For changing the UI style, sitting together is really efficient | https://drive.google.com/folderview?id=0BzeiIEOTpU2DQlNTOXF2NVlrMTA&usp=drive_web 
+*Standup Meeting after class* | 2015.10.05 | [face2face stand up meeting](https://drive.google.com/open?id=0B3QW0658qRY-QUYyYkRvOGpQWmc)| this time we did STAND UP and answered the 3 questions 
+*Sprint Review Meeting* | 2015.10.08 | [review with Jim & Paul]https://drive.google.com/folderview?id=0BzeiIEOTpU2DZTNKTnB6SmFFODg&usp=drive_web)| Both Jim and Paul see satisfied with current development process and progress. A few suggestions from Paul are recorded, which will be addressed and replied to Paul by next Monday 
+*Sprint Retrospective Meeting* | 2015.10.08 after review meetinig | [sprint2 retrospective](https://drive.google.com/folderview?id=0B3QW0658qRY-aG1LZXpiUThZMjQ&usp=sharing)|Good：Agile is implement better, for example, everyone involved better in this project and the communication among team members are better.Team contract helps team member commit to the team.  Bad: Git is difficult to use Underestimate the difficulty and effort of the tasks , lead to low progress of the projects Evidence do not be organised properly; More manual testing needed  
+*Sprint Pair Program* | 2015.10.08 | [sprint2 Pair Programming](https://drive.google.com/folderview?id=0BzeiIEOTpU2DQlNTOXF2NVlrMTA&usp=drive_web) | git usage is a barrier for all developers, who have no git usage experiences before. The pair programming is mainly to demonstrate how to collaborate using the git tool, and discuss how to beautify the web pages. For changing the UI style, sitting together is really efficient 
 
 # Sprint 3
 ## Week1
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
 *Sprint Planning Meeting* | 2015.10.12 | ?| hosted on 7th floor in WT building after SDM class 
-*Daily Standup Meetings*| daily | https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/Sprint-3-Standup-Meetings | daily meeting in the morning on Facebook Messenger
+*Daily Standup Meetings*| daily | [sprint 3 all standup meetings](https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/Sprint-3-Standup-Meetings) | daily meeting in the morning on Facebook Messenger
 *Sprint Pair Program* | ?| ?| ? 
 ## Week2 
 Meeting  | Datetime | Materials | Comments
