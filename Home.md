@@ -37,7 +37,7 @@ Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
 *Standup Meeting after class* | 2015.9.21 | this time we did NOT stand up, in reflection, this was a mistake, and it really exceeded 15 minutes, maybe it last more than 30 minutes |  https://drive.google.com/open?id=0B3QW0658qRY-OUtFS0lENzlhcms
 *Sprint Review Meeting* | 2015.09.24 | unfortunately we did not record this meeting, but the feedback from Jim is very helpful for us to improve our development process| reserved with PO and Jim on 2015.09.24 5:00pm
-*Sprint Retrospective Meeting* |2015.09.25 |The reflection on the past 2 weeks are very helpful for team construction. We all talked about the problems happened and came up a team contract to further improve the development process. Everyone has agreed on them. |https://drive.google.com/drive/folders/0B3QW0658qRY-Y3FId2o2SGp3YW8 
+*Sprint Retrospective Meeting* |2015.09.25 |The reflection on the past 2 weeks are very helpful for team construction. We all talked about the problems happened and came up a team contract to further improve the development process. Everyone has agreed on them. |https://drive.google.com/open?id=0B3QW0658qRY-S3UyNUVFU1Z4TkE 
 
 # Sprint 2
 ![](https://github.com/AUT-MCIS-ORG/public/blob/master/Burndown.Charts/sprint2.snapshot.JPG?raw=true)
