@@ -51,42 +51,42 @@
 # 2015.10.05
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* |Last Friday, I created the Source and Evidence, and Rating 3 tables and created the REST service for rating, and querying the Source/Evidence(not complete) | today I will continue working on the search function |  no issue
-*Eric*| Last firday, I done and upload the search conditions|today,I will beautify the pages | no other issue
-*Eva* |Yesterday, I worked on other papers. | Today, I will attend review meeting and work on other papers.| No Issues.
-*Jiayang*|Last friday, I didn't work on this project.   |Today, I'm gonna have meeting and keep working on my other project. | No issues.
-*Allen*| Last Friday. I was trying to address the problems about search conditions display functions|  Today, I'll keep addressing this problem. | No issues so far
-*Jeffery*| Last Friday I was studying Rspec framwork. | Today, I will do pair-programming with Mao|  No issues.
+*Mao* |Last Friday, I created the Source and Evidence, and Rating 3 tables and created the REST service for rating, and querying the Source/Evidence(not complete) , today I will continue working on the search function, no issue | | 
+*Eric*| Last fir day, I done and upload the search conditions, today,I will beautify the pages. |today,I will beautify the pages. | no other issue
+*Eva* |Yesterday, I worked on other papers. Today, I will attend review meeting and work on other papers. | Today, I will attend review meeting and work on other papers| No Issues.
+*Jiayang*|Last friday, I didn't work on this project. Today, I'm gonna have meeting and keep working on my other project. |Today, I'm gonna have meeting and keep working on my other project. | No issues.
+*Allen*| | | 
+*Jeffery*| | | 
 
 # 2015.10.06
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | Helped fix the rspec error, |  today will investigate the data table ui widget for displaying data| no issue
-*Eric*|Yesterday, I attend the stand up meeting and beautify the search page |  today, I will going to work on my other assignments too| no other issue
-*Eva* |I attended review meeting yesterday.  |Today I will work with other papers, | Some case failed in Travis-CI but passed locally.
-*Jiayang*| yesterday, we had a stand up meeting. | Today, I am going to work on my other assignments first.|No issues. 
-*Allen*| Yesterday, I did the code of search conditions| Today, I'll keep doing that| No issue so far
-*Jeffery*| Yesterday, I was implement Rspec testing with Mao|Today, I will keep doing it | No issues
+*Mao* | | | 
+*Eric*| | | 
+*Eva* | | | 
+*Jiayang*| | | 
+*Allen*| | | 
+*Jeffery*| | | 
 
 # 2015.10.07
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* |Yesterday I created the data table for each search result page |today I will continue working to parse the searching fields to create the SQL | No issues
-*Eric*| Yesterday, I work on other paper,|Today, after allen upload the search page, I will beautify it | No issues
-*Eva* | Yesterday, I attend weekly meeting|  today in will work on other assignment| No issues
-*Jiayang*| YesterdayI attend weekly meeting| today I will work on other assignments| No issues 
-*Allen*|Yesterday, I coded for search memory function |Today, I will keep doing it| No issues
-*Jeffery*|:Yesterday, I have done sample data collection from online library |Today, I need to work on other papper | No issues
+*Mao* | | | 
+*Eric*| | | 
+*Eva* | | | 
+*Jiayang*| | | 
+*Allen*| | | 
+*Jeffery*| | | 
 
 # 2015.10.08
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* |  Yesterday, I worked on the search result table creation for moderator| None | No issues
+*Mao* | | | 
 *Eric*| | | 
-*Eva* | I have worked on other papers yesterday | Today, I will attend review meeting| No issues
-*Jiayang*|Yesterday, I have worked on other papers | Today I will attend our group meeting and review meeting| No issues
+*Eva* | | | 
+*Jiayang*| | | 
 *Allen*| | | 
-*Jeffery*|Yessterday, I was doing other assignment. |  Today, I will attend the sprint review meeting| No issues
+*Jeffery*| | | 
 
 # 2015.10.09
   | What You Did | What You Will Do | Any Blocker
