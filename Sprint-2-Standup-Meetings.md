@@ -55,27 +55,27 @@
 *Eric*| Last fir day, I done and upload the search conditions, today,I will beautify the pages. |today,I will beautify the pages. | no other issue
 *Eva* |Yesterday, I worked on other papers. Today, I will attend review meeting and work on other papers. | Today, I will attend review meeting and work on other papers| No Issues.
 *Jiayang*|Last friday, I didn't work on this project. Today, I'm gonna have meeting and keep working on my other project. |Today, I'm gonna have meeting and keep working on my other project. | No issues.
-*Allen*| | | 
-*Jeffery*| | | 
+*Allen*| Last Friday. I was trying to address the problems about search conditions display functions.  |Today, I'll keep addressing this problem. | No issues so far
+*Jeffery*| Last Friday I was studying Rspec framwork.   |Today, I will do pair-programming with Mao. | No issues.
 
 # 2015.10.06
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
-*Jeffery*| | | 
+*Mao* |  Helped fix the rspec error no issue| today will investigate the data table ui widget for displaying data| No issues
+*Eric*| Yesterday, I attend the stand up meeting and beautify the search page |today, I will going to work on my other assignments too. | no other issue.
+*Eva* | Yesterday, I attend weekly meeting, today in will work on other assignment. |I attended review meeting yesterday. Today I will work with other papers | Some case failed in Travis-CI but passed locally.
+*Jiayang*|yesterday, we had a stand up meeting.  |Today, I am going to work on my other assignments first. | No issues. 
+*Allen*|Yesterday, I did the code of search conditions.   | Today, I'll keep doing that.| No issue so far
+*Jeffery*| Yesterday, I was implement Rspec testing with Mao. |Today, I will keep doing it. No issues. | No issues
 
 # 2015.10.07
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
+*Mao* | Yesterday I created the data table for each search result page| , today I will continue working to parse the searching fields to create the SQL | no issue
+*Eric*| Yesterday, I work on other paper No other issue.| Today, after allen upload the search page, I will beautify it. | No issues
+*Eva* |Yesterday, I attend weekly meeting. | Today in will work on other assignment| No issues
+*Jiayang*| Yesterday, I have done sample data collection from online library | Today, I need to work on other papper.| no issue.
+*Allen*|Yesterday, I coded for search memory function. |Today, I will keep doing it . |  no issues so far 
 *Jeffery*| | | 
 
 # 2015.10.08
