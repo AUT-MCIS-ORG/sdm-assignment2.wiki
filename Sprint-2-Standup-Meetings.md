@@ -81,19 +81,19 @@
 # 2015.10.08
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
+*Eva* | I have worked on other papers yesterday.   |Today, I will attend review meeting. | No issue.
 *Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
+*Mao* |Yesterday, I worked on the search result table creation for moderator  |today none, |  issue none
+*Jiayang*| Yesterday, I have worked on other papers.  | Today I will attend our group meeting and review meeting.| No issues.
 *Allen*| | | 
-*Jeffery*| | | 
+*Jeffery*| Yessterday, I was doing other assignment.   |Today, I will attend the sprint review meeting. | No issues.
 
 # 2015.10.09
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
-*Jeffery*| | | 
+*Mao* |Yesterday i attended the review and retrospective meeting  | today i will take a break think abt how to work on last sprint | no issue
+*Eric*|Yesterday, I attend the review meeting and retrospective meeting . |Today, I will work on other paper | no other issue
+*Eva* | Yesterday, in attend review and retrospective meeting |today I will create another two cucumber scenario. | None
+*Jiayang*|Yesterday, I've attend review meeting, retrospective meeting, uploaded Evidences on Wiki.  |Today, I will have a look how to organize wiki evidence nicer. | No issues. 
+*Allen*| Yesterday I attended the review and retrospective meeting.  |Today, I will try to fix the bugs that pointed out by PO and testers. | No issues so far.
+*Jeffery*| Yesterday, I attended the sprint review meeting. | Today, I will be doing assigent for other paper.| No issues. 
