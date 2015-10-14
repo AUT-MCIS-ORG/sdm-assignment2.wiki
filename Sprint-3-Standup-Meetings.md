@@ -1,22 +1,22 @@
 # 2015.10.12
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
-*Jeffery*| | | 
+*Eva* | Last Friday, I worked on other papers.  |Today, I will attend sprint planning meeting. | No issue.
+*Eric*| Last Friday, I work on other paper  | today, I will attend the standup meeting in WT7| no other issue
+*Mao* |Last friday none   |today I will host the planning meeting, and then talk about the user stories we shall deliver in this last sprint, and inform Paul and Jim our plan. Also I will assign some tasks to each one. |No issue  
+*Jiayang*|  Last friday, I worked on other papers. | Today, I am going to attend planning meeting and add some daily communication evidences. | No issues.
+*Allen*|Last Friday, I worked on other papers.   |Today, I will attend sprint planning meeting. | No issue.
+*Jeffery*| Last Friday, I was doing assignnment for other paper. |Today, I will attend to sprint planning meeting. | No issue
 
 # 2015.10.13
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
-*Jeffery*| | | 
+*Mao* |Yesterday i hosted the planning meeting  |today i will try to talk to Paul abt our dev plan | no issue
+*Eric*|Yesterday, I attended the sprint planning meeting no issues | Today, work no other paper | No issues
+*Eva* | Yesterday, I attended the sprint 3 planning meeting  |today, I will create some cucumber scenario. | No issue. 
+*Jiayang*|Yesterday, I've attended the planing meeting and collected some daily communication evidences.  |Today, I'm going to update wiki evidence page.  | No issues.
+*Allen*|Yesterday, I attend the sprint planning meeting.  | Today, I will code for sprint 3 tasks| No issue
+*Jeffery*|Yesterday, I attended the planning meeting.  |Today, I will work on other paper. |  No issues.
 
 # 2015.10.14
   | What You Did | What You Will Do | Any Blocker
