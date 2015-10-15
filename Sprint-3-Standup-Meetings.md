@@ -34,8 +34,7 @@
 *Mao* |Yesterday I worked on the saved_search listing function with Zhe, and sent our sprint3 user stories to PO,   |today I will continue working on searching functions. | No issue
 *Eric*|Yesterday, I worked on other papers.  | Today, I will still work on other paper. | No issues.
 *Eva* | Yesterday, I worked on other papers.  | Today, I may work on cucumber scenario, but I can't grant that.| No issue.
-*Jiayang*| Yesterday, I ended up to work on other papers.  
-| Today I will keep updating wiki evidence pages.| No issues.
+*Jiayang*| Yesterday, I ended up to work on other papers. | Today I will keep updating wiki evidence pages.| No issues.
 *Allen*| | | 
 *Jeffery*| Yesterday, I worked on other papers.  | Today, I will still work on other paper.| No issues.
 
