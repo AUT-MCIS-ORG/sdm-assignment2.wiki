@@ -21,12 +21,12 @@
 # 2015.10.14
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
-*Jeffery*| | | 
+*Mao* | Yesterday on other project | today I'm working on the search function| no issue.
+*Eric*| yesterday, I work on other paper | Today, i still work no other paper| no issue
+*Eva* | Yesterday, I worked on other paper.  | Today, I will also work on other paper.|No issue 
+*Jiayang*|Yesterday, I was working on other papers. Today I will update the evidence page a bit.  |Today I will update the evidence page a bit. | No issues
+*Allen*| Yesterday I implement saved search display | today I'll fix bigs from sprint 2| No issues
+*Jeffery*|Yesterday, I was working on other paper | Today, I will still work on other paper.| No issue 
 
 # 2015.10.15
   | What You Did | What You Will Do | Any Blocker
