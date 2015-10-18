@@ -56,6 +56,7 @@ Meeting  | Datetime | Materials | Comments
 *Sprint Pair Program* | 2015.10.08 | [sprint2 Pair Programming](https://drive.google.com/folderview?id=0BzeiIEOTpU2DQlNTOXF2NVlrMTA&usp=drive_web) | git usage is a barrier for all developers, who have no git usage experiences before. The pair programming is mainly to demonstrate how to collaborate using the git tool, and discuss how to beautify the web pages. For changing the UI style, sitting together is really efficient 
 
 # Sprint 3
+![](https://github.com/AUT-MCIS-ORG/public/blob/master/Burndown.Charts/sprint3.snapshot.JPG?raw=true)
 ## Week1
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
