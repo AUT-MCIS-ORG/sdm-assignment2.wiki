@@ -63,7 +63,7 @@ Meeting  | Datetime | Materials | Comments
 ## Week1
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
-*Sprint Planning Meeting* | 2015.10.12 | ![sprint 3 planning](https://drive.google.com/file/d/0B3QW0658qRY-RnhpNFZGZm9tVGs/view?pli=1)| hosted on 7th floor in WT building after SDM class 
+*Sprint Planning Meeting* | 2015.10.12 | [sprint 3 planning](https://drive.google.com/file/d/0B3QW0658qRY-RnhpNFZGZm9tVGs/view?pli=1)| hosted on 7th floor in WT building after SDM class 
 *Daily Standup Meetings*| daily | [sprint 3 all standup meetings](https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/Sprint-3-Standup-Meetings) | daily meeting in the morning on Facebook Messenger
 
 ## Week2 
