@@ -62,9 +62,11 @@ Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
 *Sprint Planning Meeting* | 2015.10.12 | ?| hosted on 7th floor in WT building after SDM class 
 *Daily Standup Meetings*| daily | [sprint 3 all standup meetings](https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/Sprint-3-Standup-Meetings) | daily meeting in the morning on Facebook Messenger
-*Sprint Pair Program* | ?| ?| ? 
+
 ## Week2 
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
+*Monday Face2Face Standup Meeting* | 2015.10.19 | ? | on WT 7th floor
 *Sprint Review Meeting* | 2015.10.?? | ?| ??
 *Sprint Retrospective Meeting* | | | 
+*Sprint Pair Program* | ?| ?| ? 
