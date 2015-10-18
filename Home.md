@@ -25,6 +25,7 @@ https://serler.herokuapp.com
 
 # Sprint 1
 ![](https://github.com/AUT-MCIS-ORG/public/blob/master/Burndown.Charts/sprint1.snapshot.JPG?raw=true)
+### [Team Communication History for Sprint 1](https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/Alpha-Team-Communication-History-for-Sprint1)
 ## Week1
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
@@ -41,6 +42,7 @@ Meeting  | Datetime | Materials | Comments
 
 # Sprint 2
 ![](https://github.com/AUT-MCIS-ORG/public/blob/master/Burndown.Charts/sprint2.snapshot.JPG?raw=true)
+### [Team Communication History for Sprint 2](https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/Alpha-Team-Communication-History-for-Sprint2)
 ## Week1
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
@@ -57,6 +59,7 @@ Meeting  | Datetime | Materials | Comments
 
 # Sprint 3
 ![](https://github.com/AUT-MCIS-ORG/public/blob/master/Burndown.Charts/sprint3.snapshot.JPG?raw=true)
+### [Team Communication History for Sprint 3](https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/Alpha-Team-Communication-History-for-Sprint3)
 ## Week1
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
