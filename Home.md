@@ -72,4 +72,4 @@ Meeting  | Datetime | Materials | Comments
 *Monday Face2Face Standup Meeting* | 2015.10.19 | [Planing meeting video ](https://drive.google.com/file/d/0B3QW0658qRY-Y3dTbTh3bEpBVkU/view?usp=sharing) | on WT 7th floor
 *Sprint Review Meeting* | 2015.10.?? | ?| ??
 *Sprint Retrospective Meeting* | | | 
-*Sprint Pair Program* | ?| ?| ? 
+*Sprint Pair Program* | 2015/10/19| [pair for sprint 3](https://github.com/AUT-MCIS-ORG/public/tree/master/Pair-10-19)| both front end developers are trying to fix the web page styling error 
