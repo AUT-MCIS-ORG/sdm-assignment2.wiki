@@ -21,7 +21,8 @@ https://travis-ci.org/
 
 # The SERLER application deployed in Heroku cloud
 https://serler.herokuapp.com
-
+# The SERLER Database Diagram
+![](https://github.com/AUT-MCIS-ORG/public/blob/master/Alpha%20Assets/SERLER.DB.png)
 
 # Sprint 1
 ![](https://github.com/AUT-MCIS-ORG/public/blob/master/Burndown.Charts/sprint1.snapshot.JPG?raw=true)
