@@ -41,12 +41,12 @@
 # 2015.10.16
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
+*Mao* | Yesterday I implemented the search function and the save search filters |Today I'm working on the result web page layout | no issue
 *Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
-*Jeffery*| | | 
+*Eva* | I worked on other papers yesterday|Today I will create cucumber script. | No issue
+*Jiayang*| Yesterday, I have updated wiki page for a bit. |Today Im gonna work on my other assignments. | No issues.
+*Allen*| Yesterday, I fixed bugs from spring  | Today, I will study other papers.| No issues so far.
+*Jeffery*|Yesterday, I was working on other assignment.  |Today, I will working on Rspec testing on our project. | No issues so far. 
 =================================
 # 2015.10.19
   | What You Did | What You Will Do | Any Blocker
