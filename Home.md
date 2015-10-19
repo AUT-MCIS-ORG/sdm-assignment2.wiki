@@ -69,7 +69,7 @@ Meeting  | Datetime | Materials | Comments
 ## Week2 
 Meeting  | Datetime | Materials | Comments
 --- | --- | --- |---
-*Monday Face2Face Standup Meeting* | 2015.10.19 | [Planing meeting video ](https://drive.google.com/drive/folders/0B3QW0658qRY-Z3Jscm1TZnhjYVE) | on WT 7th floor
+*Monday Face2Face Standup Meeting* | 2015.10.19 | [Planing meeting video ](https://drive.google.com/file/d/0B3QW0658qRY-Y3dTbTh3bEpBVkU/view?usp=sharing) | on WT 7th floor
 *Sprint Review Meeting* | 2015.10.?? | ?| ??
 *Sprint Retrospective Meeting* | | | 
 *Sprint Pair Program* | ?| ?| ? 
