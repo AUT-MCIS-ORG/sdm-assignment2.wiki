@@ -5,8 +5,8 @@ Student ID  | Name | Role |
 --- | --- | --- |---
 15869202 | Jia Yang Yao | System Analyst |
 15855860 | Xiao Yu Chen | Developer for Frontend and Database | 
-3       |Zhe Wang      | Developer for Front End |
-4       |Shuang He     | Cucumber Test Developer and Tester |
+14843352       |Zhe Wang      | Developer for Front End |
+15882307       |Shuang He     | Cucumber Test Developer and Tester |
 15889988|Zhen Wu       | RSpec Test Dev/Tester |
 14854389|Mao Chuan Li  | Scrum Master and Developer |
 
