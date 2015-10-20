@@ -13,11 +13,21 @@ Student ID  | Name | Role |
 # Team Contract
 **Mission**:
 * We want to get A grade
+
+
 **Norms and duties**
-*1. Send back status before 11:59am
-*2. Work 1.25 days = 10 hours per week for SERLER project
-*3. Read through every line of messages in Facebook
-*4. Once there is a task assigned to one, the assignee need to create one task by himself/herself on Trello board, and set a deadline on the task
+
+
+1. Send back status before 11:59am
+
+
+2. Work 1.25 days = 10 hours per week for SERLER project
+
+
+3. Read through every line of messages in Facebook
+
+
+4. Once there is a task assigned to one, the assignee need to create one task by himself/herself on Trello board, and set a deadline on the task
 
 # Current Sprint Burndown Chart
 https://docs.google.com/spreadsheets/d/1Svn_vg_LsR_JiSNcve9GZPzmbfnVvi0wCQ7MP78zzBM/edit#gid=0
