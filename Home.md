@@ -17,7 +17,7 @@ https://github.com/AUT-MCIS-ORG/sdm-assignment2/issues
 https://github.com/AUT-MCIS-ORG/sdm-assignment2/wiki/JS-code-standard-in-Serler
 
 # The Travis CI server
-https://travis-ci.org/
+https://travis-ci.org/ ![](https://api.travis-ci.org/AUT-MCIS-ORG/sdm-assignment2.svg)
 
 # The SERLER application deployed in Heroku cloud
 https://serler.herokuapp.com
