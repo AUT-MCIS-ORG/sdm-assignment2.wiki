@@ -51,32 +51,32 @@
 # 2015.10.19
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
-*Jeffery*| | | 
+*Mao* | recorded in video| | 
+*Eric*| recorded in video| | 
+*Eva* | recorded in video| | 
+*Jiayang*| recorded in video| | 
+*Allen*| recorded in video| | 
+*Jeffery*| recorded in video| | 
 
 # 2015.10.20
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
-*Jeffery*| | | 
+*Mao* | None stopped working| | 
+*Eric*| None stopped working| | 
+*Eva* None stopped working| | | 
+*Jiayang*| None stopped working| | 
+*Allen*| None stopped working| | 
+*Jeffery*| None stopped working| | 
 
 # 2015.10.21
   | What You Did | What You Will Do | Any Blocker
 --- | --- | --- |---
-*Mao* | | | 
-*Eric*| | | 
-*Eva* | | | 
-*Jiayang*| | | 
-*Allen*| | | 
-*Jeffery*| | | 
+*Mao* | None stopped working| | 
+*Eric*| None stopped working| | 
+*Eva* | None stopped working| | 
+*Jiayang*| None stopped working| | 
+*Allen*| None stopped working| | 
+*Jeffery*| None stopped working| | 
 
 # 2015.10.22
   | What You Did | What You Will Do | Any Blocker
