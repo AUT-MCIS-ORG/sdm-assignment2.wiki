@@ -11,6 +11,8 @@ Student ID  | Name | Role |
 14854389|Mao Chuan Li  | Scrum Master and Developer |
 
 # Team Contract
+   # Mission: We want to get A grade
+   # Norms and duties
 1. Send back status before 11:59am
 2. Work 1.25 days = 10 hours per week for SERLER project
 3. Read through every line of messages in Facebook
