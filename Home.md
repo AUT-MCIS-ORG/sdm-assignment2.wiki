@@ -1,5 +1,20 @@
 # Welcome to the SDM SERLER Project - Alpha Team's Wiki
 In this page, we listed all relevant materials generated in the process of development of SERLER application
+# Alpha Team Members and Roles
+Student ID  | Name | Role | Comments
+--- | --- | --- |---
+15869202 | Jia Yang Yao | System Analyst |
+15855860 | Xiao Yu Chen | Developer for Frontend and Database | 
+3       |Zhe Wang      | Developer for Front End |
+4       |Shuang He     | Cucumber Test Developer and Tester |
+15889988|Zhen Wu       | RSpec Test Dev/Tester |
+14854389 Mao Chuan Li  | Scrum Master and Developer |
+
+# Team Contract
+1. Send back status before 11:59am
+2. Work 1.25 days = 10 hours per week for SERLER project
+3. Read through every line of messages in Facebook
+4. Once there is a task assigned to one, the assignee need to create one task by himself/herself on Trello board, and set a deadline on the task
 
 # Current Sprint Burndown Chart
 https://docs.google.com/spreadsheets/d/1Svn_vg_LsR_JiSNcve9GZPzmbfnVvi0wCQ7MP78zzBM/edit#gid=0
