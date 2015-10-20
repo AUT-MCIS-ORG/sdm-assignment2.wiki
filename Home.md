@@ -37,6 +37,12 @@ The last commit build status: ![The last commit build status:](https://api.travi
 
 # The SERLER application deployed in Heroku cloud
 https://serler.herokuapp.com
+### Pre-built accounts to access the system
+* regular@serler.com/password
+* analyst@serler.com/password
+* moderator@serler.com/password
+* admin@serler.com/password
+
 # The SERLER Database Diagram
 ![](https://github.com/AUT-MCIS-ORG/public/blob/master/Alpha%20Assets/SERLER.DB.png)
 
